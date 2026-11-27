@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Proyección - Biblia Sincronizada</title>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
     /* ---------- FUENTE CMG SANS INCRUSTADA (no depende de internet) ----------
        Las tres variantes son las fuentes originales de Church Motion Graphics
@@ -113,146 +112,7 @@
     .status.connected { background: #dcece5; color: #173f35; }
 
     mark { color: #111; border-radius: 3px; }
-/* ---------- MODO GAMER (añadido v27): neón azul noche. Los otros modos
-   no se tocán. Requiere "gamer" en la lista FONDOS de este archivo. ---------- */
-    body.f-gamer {
-      background:
-        radial-gradient(1200px 520px at 85% -10%, rgba(59,130,246,.16), transparent 60%),
-        radial-gradient(900px 480px at -8% 110%, rgba(139,92,246,.13), transparent 55%),
-        linear-gradient(180deg, #0B1026 0%, #101735 100%);
-      color: #F1F5F9;
-    }
-    body.f-gamer .reference {
-      color: #67E8F9;
-      text-shadow: 0 0 22px rgba(34,211,238,.35);
-      font-family: 'Orbitron', 'CMG Sans', 'Roboto', sans-serif;
-      letter-spacing: .06em;
-    }
-    body.f-gamer .text {
-      font-family: 'Space Grotesk', 'CMG Sans', 'Roboto', sans-serif;
-      text-shadow: 0 2px 18px rgba(34,211,238,.15);
-    }
-    body.f-gamer mark { color: #08111F; }
-    body.f-gamer .palabra { color: #08111F; }
-    body.f-gamer .status { background: rgba(34,211,238,.14); color: #A5F3FC; opacity:.85; }
-    body.f-gamer .status.connected { background: rgba(34,211,238,.24); color: #A5F3FC; }
-    body.f-gamer #partBadge { background: linear-gradient(135deg,#22D3EE,#3B82F6); color: #08111F; }
-    body.f-gamer .fullscreen-button { background: rgba(34,211,238,.18); color: #A5F3FC; }
-    body.f-gamer #startOverlay { background: rgba(2,6,23,.90); }
-    body.f-gamer #startBtn { background: linear-gradient(135deg,#22D3EE 0%,#3B82F6 100%); color: #08111F; box-shadow: 0 4px 24px rgba(34,211,238,.35); }
-    body.f-gamer .ov-note { color: #94A3B8; }
 
-    /* ---------- MODO APOCALÍPTICO: fuego, brasas y cenizas. Colores vibrantes
-       (rojo/naranja/dorado) sobre fondo carbón, con la MISMA tipografía que el
-       modo gamer (Orbitron + Space Grotesk). Requiere "apocaliptico" en la
-       lista FONDOS de este archivo. ---------- */
-    body.f-apocaliptico {
-      background:
-        radial-gradient(1200px 540px at 50% -12%, rgba(255,120,0,.42), transparent 60%),
-        radial-gradient(900px 500px at 18% 112%, rgba(220,38,38,.38), transparent 55%),
-        radial-gradient(720px 400px at 92% 80%, rgba(251,191,36,.26), transparent 55%),
-        radial-gradient(420px 220px at 70% 40%, rgba(255,80,0,.22), transparent 60%),
-        linear-gradient(180deg, #1A0500 0%, #2D0A00 45%, #160300 100%);
-      color: #FFF5E1;
-    }
-    body.f-apocaliptico .reference {
-      color: #FFB800;
-      text-shadow: 0 0 26px rgba(255,100,0,.65), 0 0 10px rgba(255,200,0,.45);
-      font-family: 'Orbitron', 'CMG Sans', 'Roboto', sans-serif;
-      letter-spacing: .06em;
-    }
-    body.f-apocaliptico .text {
-      font-family: 'Space Grotesk', 'CMG Sans', 'Roboto', sans-serif;
-      text-shadow: 0 2px 18px rgba(255,80,0,.40), 0 0 8px rgba(255,150,0,.30);
-    }
-    body.f-apocaliptico mark { color: #1A0500; }
-    body.f-apocaliptico .palabra { color: #1A0500; }
-    body.f-apocaliptico .status { background: rgba(255,100,0,.18); color: #FFD580; opacity:.85; }
-    body.f-apocaliptico .status.connected { background: rgba(255,150,0,.30); color: #FFE8B8; }
-    body.f-apocaliptico #partBadge {
-      background: linear-gradient(135deg,#FF6B00 0%,#DC2626 100%);
-      color: #FFF5E1;
-      box-shadow: 0 0 18px rgba(255,80,0,.50);
-    }
-    body.f-apocaliptico .fullscreen-button { background: rgba(255,100,0,.22); color: #FFD580; }
-    body.f-apocaliptico #startOverlay { background: rgba(15,4,0,.92); }
-    body.f-apocaliptico #startBtn {
-      background: linear-gradient(135deg,#FF6B00 0%,#DC2626 100%);
-      color: #FFF5E1;
-      box-shadow: 0 4px 26px rgba(255,80,0,.50);
-    }
-    body.f-apocaliptico .ov-note { color: #FFB888; }
-
-    #startOverlay {
-      position: fixed; inset: 0; z-index: 50;
-      background: rgba(5,10,8,0.88);
-      display: flex; align-items: center; justify-content: center;
-    }
-    #startOverlay.hidden { display: none; }
-    .ov-card { text-align: center; color: #fff; padding: 20px; }
-    .ov-title { font-family: 'CMG Sans', sans-serif; font-weight: 900; font-size: 34px; margin-bottom: 26px; }
-    #startBtn {
-      border: none; border-radius: 14px; padding: 22px 40px;
-      background: #173f35; color: #fff; font-size: 26px; font-weight: bold;
-      cursor: pointer; box-shadow: 0 4px 20px rgba(0,0,0,0.5);
-    }
-    #startBtn:active { transform: scale(0.97); }
-    .ov-note { margin-top: 18px; font-size: 15px; color: #b9c6c0; line-height: 1.5; }
-
-    /* ===== v32: CANDADO de pantalla ===== */
-    /* Overlay con el código de 4 letras + botón liberar. Visible cuando la
-       pantalla está libre (sin dueño). */
-    #lockOverlay {
-      position: fixed; inset: 0; z-index: 60;
-      display: flex; align-items: center; justify-content: center;
-      flex-direction: column; gap: 28px;
-      background: linear-gradient(180deg, rgba(8,12,30,.96), rgba(2,6,23,.98));
-      padding: 24px;
-    }
-    #lockOverlay.hidden { display: none; }
-    .lock-title {
-      font-family: 'Orbitron', 'CMG Sans', sans-serif; font-weight: 900;
-      font-size: clamp(26px, 4vw, 48px); color: #67E8F9; letter-spacing: 2px;
-      text-shadow: 0 0 26px rgba(34,211,238,.45);
-    }
-    .lock-sub { color: #94A3B8; font-size: clamp(16px, 2vw, 22px); margin-top: -16px; }
-    .lock-code-box {
-      display: flex; gap: clamp(12px, 2vw, 22px);
-      padding: clamp(20px, 3vw, 36px) clamp(28px, 4vw, 56px);
-      background: rgba(148,163,184,.10); border: 2px solid rgba(34,211,238,.35);
-      border-radius: 22px; box-shadow: 0 0 40px rgba(34,211,238,.18), inset 0 0 30px rgba(2,6,23,.4);
-    }
-    .lock-digit {
-      width: clamp(56px, 8vw, 96px); height: clamp(72px, 10vw, 120px);
-      display: flex; align-items: center; justify-content: center;
-      font-family: 'Orbitron', 'CMG Sans', monospace; font-weight: 900;
-      font-size: clamp(48px, 7vw, 92px);
-      color: #FBBF24;
-      background: rgba(2,6,23,.7);
-      border: 2px solid rgba(251,191,36,.4);
-      border-radius: 14px;
-      text-shadow: 0 0 20px rgba(251,191,36,.55), 0 0 8px rgba(251,191,36,.7);
-    }
-    /* Modo apocalíptico: candado en rojo/dorado en vez de cian/dorado */
-    body.f-apocaliptico #lockOverlay { background: linear-gradient(180deg, rgba(26,5,0,.97), rgba(15,4,0,.98)); }
-    body.f-apocaliptico .lock-title { color: #FFB800; text-shadow: 0 0 26px rgba(255,100,0,.6); }
-    body.f-apocaliptico .lock-sub { color: #FFB888; }
-    body.f-apocaliptico .lock-code-box { border-color: rgba(255,107,0,.5); box-shadow: 0 0 40px rgba(255,80,0,.30); }
-    body.f-apocaliptico .lock-digit { border-color: rgba(255,107,0,.55); }
-    .lock-foot { color: #64748B; font-size: clamp(13px, 1.6vw, 17px); text-align: center; max-width: 600px; line-height: 1.6; }
-    .lock-foot b { color: #94A3B8; }
-    .lock-owner {
-      position: fixed; bottom: 12px; right: 12px; z-index: 70;
-      display: none; align-items: center; justify-content: center;
-      width: 26px; height: 26px; border-radius: 50%;
-      background: rgba(2,6,23,.35); border: 1px solid rgba(148,163,184,.25);
-      color: #94A3B8; font-size: 13px; cursor: pointer;
-      opacity: .25; transition: opacity .2s, transform .2s;
-    }
-    .lock-owner:hover { opacity: .9; transform: scale(1.08); }
-    body.f-apocaliptico .lock-owner { background: rgba(26,5,0,.45); border-color: rgba(255,107,0,.4); color: #FFB888; }
-    body.f-apocaliptico .lock-owner:hover { opacity: 1; }
-    .lock-owner.visible { display: flex; }
   </style>
 </head>
 <body class="f-claro">
@@ -264,30 +124,6 @@
   <div id="partBadge">Parte 1 ▶</div>
   <div id="status" class="status">Conectando...</div>
 
-  <div id="startOverlay">
-    <div class="ov-card">
-      <div class="ov-title">📖 BIBLIA SINCRONIZADA</div>
-      <button id="startBtn">⛶ PANTALLA COMPLETA</button>
-      <div class="ov-note">Tocá una vez para activar la vista completa.<br>Después se mantiene sola en cada proyección.</div>
-    </div>
-  </div>
-
-  <!-- v32: candado de pantalla -->
-  <div id="lockOverlay">
-    <div class="lock-title">🔒 PANTALLA LIBRE</div>
-    <div class="lock-sub">El predicador debe tipear este código en su teléfono:</div>
-    <div class="lock-code-box">
-      <div class="lock-digit" id="codeDigit0">-</div>
-      <div class="lock-digit" id="codeDigit1">-</div>
-      <div class="lock-digit" id="codeDigit2">-</div>
-      <div class="lock-digit" id="codeDigit3">-</div>
-    </div>
-    <div class="lock-foot">Decile el código al predicador, o que lo mire de la pantalla.<br>El código cambia cuando se libera la pantalla (icono 🚪 abajo a la derecha) o cuando se reinicia la compu.</div>
-  </div>
-  <!-- v32: candado de pantalla. status oculto: no distrae -->
-  <div id="status" class="status" style="display:none">Conectando...</div>
-  <div id="lockOwner" class="lock-owner" title="Liberar la pantalla">🚪</div>
-
   <script>
     const reference = document.getElementById("reference");
     const text = document.getElementById("text");
@@ -295,10 +131,6 @@
     const fullscreenButton = document.getElementById("fullscreenButton");
     const partBadge = document.getElementById("partBadge");
     const main = document.getElementById("main");
-    const startOverlay = document.getElementById("startOverlay");
-    const startBtn = document.getElementById("startBtn");
-    const lockOverlay = document.getElementById("lockOverlay");
-    const lockOwner = document.getElementById("lockOwner");
 
     let ws;
     let ultimoData = null;
@@ -307,78 +139,6 @@
     let parteActual = 0;
 
     const MAX_LINEAS = 4;
-
-    // ===== v32: CANDADO de pantalla =====
-    // Sin 0, O, 1, I, L para no confundir al dictar.
-    const CODE_CHARS = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
-    let codigoPantalla = "";      // 4 letras que ve el predicador en la pantalla
-    let duenoId = "";             // adminId del predicador que tomó el control
-    let ultimoHeartbeat = 0;      // ts del último mensaje del dueño
-    const TIMEOUT_DUENO_MS = 10 * 60 * 1000;  // 10 min sin actividad -> libera solo
-    let inactividadTimer = null;
-
-    function genCodigo() {
-      let s = "";
-      for (let i = 0; i < 4; i++) s += CODE_CHARS[Math.floor(Math.random() * CODE_CHARS.length)];
-      return s;
-    }
-    function pintarCodigo() {
-      for (let i = 0; i < 4; i++) {
-        document.getElementById("codeDigit" + i).textContent = codigoPantalla[i];
-      }
-    }
-    function mostrarLockOverlay() {
-      lockOverlay.classList.remove("hidden");
-      lockOwner.classList.remove("visible");
-    }
-    function ocultarLockOverlay() {
-      lockOverlay.classList.add("hidden");
-      lockOwner.classList.add("visible");
-    }
-    function liberarPantalla(avisoAdmin) {
-      if (avisoAdmin && duenoId && ws && ws.readyState === WebSocket.OPEN) {
-        ws.send(JSON.stringify({
-          type: "project",
-          reference: "",
-          data: { type: "auth-lost", adminId: duenoId }
-        }));
-      }
-      duenoId = "";
-      ultimoData = null;
-      totalPartes = 1; parteActual = 0;
-      reference.textContent = "Biblia Sincronizada";
-      text.className = "text waiting";
-      text.innerHTML = "Esperando que el predicador proyecte un versículo...";
-      partBadge.style.display = "none";
-      codigoPantalla = genCodigo();
-      try { sessionStorage.setItem("proyCodigo", codigoPantalla); } catch(e) {}
-      pintarCodigo();
-      mostrarLockOverlay();
-    }
-    // botón de liberar (arriba a la derecha cuando hay dueño)
-    lockOwner.addEventListener("click", () => {
-      if (!duenoId) return;
-      if (!confirm("¿Liberar la pantalla? Se generará un código nuevo.")) return;
-      liberarPantalla(true);
-    });
-    // timeout de inactividad: si pasan 10 min sin que el dueño mande nada, libera
-    function reiniciarInactividad() {
-      ultimoHeartbeat = Date.now();
-      clearTimeout(inactividadTimer);
-      inactividadTimer = setTimeout(() => {
-        if (duenoId) {
-          console.log("Pantalla liberada por inactividad (10 min).");
-          liberarPantalla(true);
-        }
-      }, TIMEOUT_DUENO_MS);
-    }
-    // al iniciar: recuperar el código de sessionStorage si existe (recarga de página)
-    try {
-      codigoPantalla = sessionStorage.getItem("proyCodigo") || genCodigo();
-      sessionStorage.setItem("proyCodigo", codigoPantalla);
-    } catch(e) { codigoPantalla = genCodigo(); }
-    pintarCodigo();
-    mostrarLockOverlay();
 
     // ---------- ABREVIATURAS ----------
     function normalizar(s) {
@@ -405,7 +165,7 @@
     }
 
     // ---------- FONDOS ----------
-    const FONDOS = ["claro", "doodle-claro", "sepia", "oscuro", "doodle-oscuro", "azul", "gamer", "apocaliptico"];
+    const FONDOS = ["claro", "doodle-claro", "sepia", "oscuro", "doodle-oscuro", "azul"];
     function doodleSVG(color, op) {
       const s =
         "<g fill='none' stroke='" + color + "' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='" + op + "'>" +
@@ -437,8 +197,6 @@
       if (document.fullscreenElement) return;
       document.documentElement.requestFullscreen().catch(() => {});
     }
-    function ocultarOverlay() { startOverlay.classList.add("hidden"); }
-    startBtn.addEventListener("click", () => { pedirPantallaCompleta(); ocultarOverlay(); });
     fullscreenButton.addEventListener("click", pedirPantallaCompleta);
 
     function escapeHtml(s) {
@@ -531,57 +289,7 @@
 
     function mostrarProyeccion(data) {
       if (!data) return;
-      // v32: auth y release NO se filtran por adminId (los puede mandar cualquiera)
-      if (data.type === "auth") {
-        // predicador pide tomar el control con el código
-        if (!data.codigo || !data.adminId) return;
-        if (data.codigo.toUpperCase() === codigoPantalla) {
-          // código correcto: si no hay dueño, lo tomo. Si hay dueño, deny.
-          if (duenoId && duenoId !== data.adminId) {
-            ws.send(JSON.stringify({
-              type: "project", reference: "",
-              data: { type: "auth-deny", adminId: data.adminId }
-            }));
-          } else {
-            duenoId = data.adminId;
-            ocultarLockOverlay();
-            reiniciarInactividad();
-            ws.send(JSON.stringify({
-              type: "project", reference: "",
-              data: { type: "auth-ok", adminId: duenoId }
-            }));
-          }
-        } else {
-          // código incorrecto
-          ws.send(JSON.stringify({
-            type: "project", reference: "",
-            data: { type: "auth-deny", adminId: data.adminId }
-          }));
-        }
-        return;
-      }
-      if (data.type === "release") {
-        // el dueño libera la pantalla
-        if (duenoId && data.adminId === duenoId) liberarPantalla(false);
-        return;
-      }
-      // v32: filtrar verse/theme/parts-info por adminId del dueño
-      // (si no hay dueño o el adminId no coincide, NO se muestra). Así evitamos
-      // que 3 admins con la URL proyecten al mismo tiempo.
-      if (data.adminId && duenoId && data.adminId !== duenoId) return;
-      // auto-tomar el control si un admin (el primero que manda algo) ya había
-      // hecho auth: el dueño se setea solo con el primer project legítimo.
-      if (data.adminId && !duenoId) {
-        // si no hay dueño todavía, no dejamos que se proyecte sin auth previo.
-        // el admin debería haber mandado auth antes.
-        return;
-      }
-      reiniciarInactividad();
       if (data.type === "verse") {
-        if (!startOverlay.classList.contains("hidden")) {
-          ocultarOverlay();
-          pedirPantallaCompleta();
-        }
         mostrarVerse(data);
       }
       else if (data.type === "freeText") mostrarFree(data);
@@ -619,8 +327,7 @@
           verse: ultimoData.verse,
           chapter: ultimoData.chapter,
           bookNumber: ultimoData.bookNumber,
-          pid: ultimoData.pid,
-          adminId: duenoId  // v32: para que otros admins lo ignoren
+          pid: ultimoData.pid
         }
       }));
     }
@@ -636,7 +343,7 @@
       const protocol = location.protocol === "https:" ? "wss:" : "ws:";
       ws = new WebSocket(`${protocol}//${location.host}`);
       ws.addEventListener("open", () => {
-        status.textContent = "Conectado · v20 CMG";
+        status.textContent = "Conectado · v21 CMG";
         status.classList.add("connected");
       });
       ws.addEventListener("close", () => {
